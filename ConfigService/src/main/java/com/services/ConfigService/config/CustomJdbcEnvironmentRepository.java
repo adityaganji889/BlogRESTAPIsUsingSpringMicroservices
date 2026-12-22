@@ -30,7 +30,7 @@ public class CustomJdbcEnvironmentRepository extends JdbcEnvironmentRepository {
 
 		    // Fetch properties as key=value strings
 		    List<Property> properties = jdbcTemplate.query(
-		            "SELECT `application`,`value` FROM properties WHERE `application` = ? AND `profile` = ? AND `label` = ?",
+		            "SELECT application,value FROM properties WHERE application = ? AND profile = ? AND label = ?",
 		            extractor, application, profile, label
 		    );
 
